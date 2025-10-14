@@ -1,0 +1,76 @@
+<HTML>
+ <head>
+<title> Mi primer pagina web </title>
+</head>
+
+<style>
+  .mi-clase {
+    font-family: "Times New Roman", serif;
+  }
+
+table, th, td {
+  border:1px solid hsl(0, 0%, 0%);
+}
+</style>
+
+<body style="background-color: lightblue;">
+<h1> Genesis Daniela Hernandez Vilchis </h1>
+<h2> Un poco de mi.....</h2> 
+
+<p class="mi-clase"> Hola soy Geni, soy de salina cruz y actualmente estoy estudiando en la UNISTMO, soy fanatica del cafe y respecto ala comida me gustan mas las comidas fritas, no me gusta mucho tomar refrescos y con  las frustas me encanta la jicama, 
+encuanto al entretenimientos me gustas los Kdramas y las peliculas animadas, mi animal preferido son los gatos. </p>
+
+<h1> Creacion de una lista </h1>
+<ol> Musica favorita 
+<li> Katy Perry</li>
+<li> Alec Benjamin </li>
+<li> Reik </li>
+</ol>
+
+<caption>Hermanos</caption>
+<table style="width:50%">
+<tr>
+<th>Nombre</th>
+<th>Edad</th>
+<th>Genero</th>
+</tr>
+
+<tr>
+<td>Gustavo</td>
+<td>25</td>
+<td>Hombre</td>
+</tr>
+
+<tr>
+<td>Genesis</td>
+<td>20</td>
+<td>Mujer</td>
+</tr>
+
+<tr>
+<td>Kenia</td>
+<td>17</td>
+<td>Mujer</td>
+</tr>
+
+<tr>
+<td>Gabriela</td>
+<td>12</td>
+<td>Mujer</td>
+</tr>
+
+</table>
+
+<!-- para agregar un formulario para comentario --> 
+<form action="/procesar-comentario" method="post">
+  <label for="nombre">Nombre:</label>
+  <input type="text" id="nombre" name="nombre"><br><br>
+  <label for="comentario">Comentario:</label><br>
+  <textarea id="comentario" name="comentario" rows="4" cols="50"></textarea><br><br>
+
+  <input type="submit" value="Enviar Comentario">
+</form>
+</div>
+</body>
+
+</HTML>
